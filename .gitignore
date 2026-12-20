@@ -1,0 +1,8 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+citeseer_data/
+cooking200_data/
+paper_runs/
+cooking200_runs/
+.DS_Store
